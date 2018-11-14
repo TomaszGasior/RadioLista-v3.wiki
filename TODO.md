@@ -1,7 +1,6 @@
 # Strony
 
 - Strona główna
-- Rejestracja
 - Wyszukiwarka wykazów
 - Moje konto
 - Kopiuj stację
@@ -37,7 +36,7 @@
 
 # Inne
 
-- ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
+- Czytelniejsze komunikaty błędów walidacji. ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
 - Wynieść komunikaty UI do pliku tłumaczeń. Tłumaczenie UI na angielski.
 - Testy.
 - Przykładowe dane DB.
