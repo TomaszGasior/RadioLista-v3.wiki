@@ -1,7 +1,5 @@
 # Strony
 
-- Strona główna
-- Wyszukiwarka wykazów
 - Kopiuj stację
 - Usuwanie wykazu i stacji
 - Eksport wykazu
@@ -9,7 +7,6 @@
 
 # Do przeportowania
 
-- Kompatybilność: /wykaz, /wszystkie-wykazy, /profil.
 - Komunikaty błędów walidacji.
 - Ciemne błędy (404, 500 itp.). Przerwa techniczna.
 - CKEditor.
