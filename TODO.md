@@ -2,7 +2,6 @@
 
 - Strona główna
 - Wyszukiwarka wykazów
-- Moje konto
 - Kopiuj stację
 - Usuwanie wykazu i stacji
 - Eksport wykazu
@@ -11,7 +10,7 @@
 # Do przeportowania
 
 - Kompatybilność: /wykaz, /wszystkie-wykazy, /profil.
-- Walidacja niezmapowanych foremek.
+- Komunikaty błędów walidacji.
 - Ciemne błędy (404, 500 itp.). Przerwa techniczna.
 - CKEditor.
 - Sitemap.xml.
@@ -36,7 +35,7 @@
 
 # Inne
 
-- Czytelniejsze komunikaty błędów walidacji. ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
+- ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
 - Wynieść komunikaty UI do pliku tłumaczeń. Tłumaczenie UI na angielski.
 - Testy.
 - Przykładowe dane DB.
