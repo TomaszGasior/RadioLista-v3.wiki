@@ -15,13 +15,6 @@
 - Statystyki Piwik.
 - Panel administracyjny.
 
-# Konwersja DB z RLv2
-
-- Wszystkie stringi nie-HTML: odescape'ować.
-- RadioTable.appearance: uzupełnić brakujące klucze tablicy.
-- RadioTable.columns: tylko widoczne kolumny zamiast wszystkich, kolumny jako wartości nie jako klucze.
-- RadioStation.privateNumber/power: konwersja z 0 na NULL.
-
 # Refaktoryzacja frontendu
 
 - Przejrzeć skrypty JS, zapewne większość do przepisania. Szczególnie radiotablecolumnsui.
