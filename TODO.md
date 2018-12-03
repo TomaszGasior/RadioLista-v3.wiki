@@ -27,5 +27,6 @@
 
 - ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
 - Wynieść komunikaty UI do pliku tłumaczeń. Tłumaczenie UI na angielski.
+- Command do zmiany hasła użytkownika.
 - Testy.
 - Przykładowe dane DB.
