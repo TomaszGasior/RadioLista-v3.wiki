@@ -3,7 +3,6 @@
 - Kopiuj stację
 - Usuwanie wykazu i stacji
 - Eksport wykazu
-- Kontakt
 
 # Do przeportowania
 
