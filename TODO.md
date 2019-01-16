@@ -27,5 +27,3 @@
 - ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
 - Wynieść komunikaty UI do pliku tłumaczeń. Tłumaczenie UI na angielski.
 - Testy automatyczne.
-- Przykładowe dane DB.
-- Przejrzeć i dobrać starannie zależności projektu, composer.
