@@ -1,10 +1,8 @@
-# Refaktoryzacja frontendu
+# Frontend
 
-- Przejrzeć skrypty JS, zapewne większość do przepisania. Szczególnie radiotablecolumnsui.
-- Nazwy klas CSS z minusami zamiast camelCase.
-- Foremki z |fieldset| i |div| zamiast |dl|.
 - Rozwiązać kwestię ekranów logowania i rejestracji pod oddzielnymi URL-ami i jako karty.
 - Czytelniejsze tytuły stron aplikacji. Np. edycja stacji — ale jakiej, gdzie, skąd.
+- Style mobilne.
 
 # Panel administracyjny
 
