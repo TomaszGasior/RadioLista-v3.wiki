@@ -13,15 +13,12 @@
 
 # Do przeportowania
 
-- Komunikaty błędów walidacji.
 - Ciemne błędy (404, 500 itp.). Przerwa techniczna.
 - CKEditor.
 - Sitemap.xml.
-- Cache: wykazów, publicznych list wykazów.
 - Statystyki Piwik.
 
 # Inne
 
-- ValidationFlashErrorExtension: etykieta błędnego pola w komunikacie.
 - Wynieść komunikaty UI do pliku tłumaczeń. Tłumaczenie UI na angielski.
 - Testy automatyczne.
