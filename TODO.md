@@ -1,6 +1,5 @@
 # Frontend
 
-- Rozwiązać kwestię ekranów logowania i rejestracji pod oddzielnymi URL-ami i jako karty.
 - Czytelniejsze tytuły stron aplikacji. Np. edycja stacji — ale jakiej, gdzie, skąd.
 - Style mobilne.
 
@@ -13,7 +12,6 @@
 
 # Do przeportowania
 
-- Ciemne błędy (404, 500 itp.). Przerwa techniczna.
 - CKEditor.
 - Sitemap.xml.
 - Statystyki Piwik.
