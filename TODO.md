@@ -1,8 +1,3 @@
-# Frontend
-
-- Czytelniejsze tytuły stron aplikacji. Np. edycja stacji — ale jakiej, gdzie, skąd.
-- Style mobilne.
-
 # Panel administracyjny
 
 - Dziennik błędów. Konfiguracja logowania ich.
