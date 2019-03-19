@@ -14,4 +14,5 @@
 # Inne
 
 - Wynieść komunikaty UI do pliku tłumaczeń. Tłumaczenie UI na angielski.
+- Sanityzacja opisu HTML wykazów i profili użytkowników!
 - Testy automatyczne.
